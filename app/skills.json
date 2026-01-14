@@ -1,0 +1,9 @@
+{
+  "languages": ["python", "java", "c++", "javascript","c#"],
+  "ml": ["pytorch", "tensorflow", "nlp", "machine learning","nn","opencv"],
+  "backend": ["fastapi", "django","dotnet core"],
+  "cloud": ["aws", "docker", "kubernetes","azure"],
+  "frameworks" : ["angular","dotnet core","fastapi"],
+  "foundations" : ["oops","dsa"],
+  "tools" : ["pgadmin","github desktop","bruno"]
+}
